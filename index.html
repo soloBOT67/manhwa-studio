@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101321">
+<title>Manhwa Studio</title>
+<style>
+:root{--bg:#0b0e18;--panel:#151a2a;--panel2:#1b2235;--line:#2b3450;--text:#f5f6ff;--muted:#a3adc4;--purple:#a78bfa;--cyan:#70d6d0;--danger:#ff9caa}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#282044 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{max-width:1040px;margin:auto;padding:20px 15px 50px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:25px}.brand{display:flex;align-items:center;gap:11px}.logo{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,#a78bfa,#6c5ce7);display:grid;place-items:center;font-size:22px;box-shadow:0 8px 30px #8064e544}.brand h1{font-size:19px;margin:0;letter-spacing:.2px}.brand small{display:block;color:var(--muted);font-size:11px}.pill{font-size:11px;border:1px solid #4a426b;color:#d6caff;border-radius:99px;padding:5px 9px;white-space:nowrap}
+.hero{margin:18px 0 22px}.eyebrow{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}.hero h2{font-size:clamp(28px,7vw,43px);line-height:1.08;letter-spacing:-1.4px;margin:8px 0 10px}.hero p{max-width:650px;color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}.card{background:linear-gradient(160deg,#1a2032,#121725);border:1px solid var(--line);border-radius:19px;padding:17px;box-shadow:0 12px 40px #0002}.card h3{margin:0 0 4px;font-size:16px}.sub{color:var(--muted);font-size:12px;margin:0 0 14px}
+label{display:block;font-weight:650;font-size:13px;margin:13px 0 7px}input[type=text],textarea,select{width:100%;border:1px solid #39435f;background:#0e1321;color:var(--text);border-radius:11px;padding:12px;outline:none}textarea{min-height:100px;resize:vertical}input:focus,textarea:focus,select:focus{border-color:var(--purple)}
+.upload{border:1.5px dashed #566080;background:#101626;border-radius:14px;padding:16px;text-align:center}.upload strong{display:block;margin:5px 0}.upload span{font-size:12px;color:var(--muted)}input[type=file]{width:100%;font-size:12px;color:var(--muted);margin-top:10px}
+#panelList{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}.panel{background:#0e1321;border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}.panel img{width:100%;height:105px;object-fit:cover;display:block}.panel .meta{padding:6px;font-size:10px;color:var(--muted);overflow-wrap:anywhere}.panel .move{display:flex;gap:4px;padding:0 6px 7px}.panel button{flex:1;background:#29324a;color:#fff;border:0;border-radius:6px;padding:5px;font-size:11px}
+.row{display:grid;grid-template-columns:1fr;gap:10px}.btn{border:0;border-radius:12px;padding:13px 17px;font-weight:800;background:linear-gradient(110deg,#b49aff,#8b75f2);color:#151025;width:100%;box-shadow:0 8px 22px #9b83ff33}.btn.secondary{background:#28314a;color:#e8eaff;box-shadow:none}.btn:disabled{opacity:.5;cursor:not-allowed}
+.notice{border:1px solid #62523b;background:#292317;color:#f4dca7;border-radius:12px;padding:12px;font-size:12px;margin-top:12px}.status{color:var(--muted);font-size:12px;min-height:20px;margin-top:10px;overflow-wrap:anywhere}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:9px}.step{background:#101626;border:1px solid var(--line);border-radius:12px;padding:11px}.step b{display:block;font-size:12px}.step span{font-size:11px;color:var(--muted)}
+footer{color:#74809b;text-align:center;font-size:11px;margin-top:24px}
+@media(min-width:720px){.wrap{padding:30px 24px 60px}.grid{grid-template-columns:1.05fr .95fr}.card{padding:21px}#panelList{grid-template-columns:repeat(4,minmax(0,1fr))}.row{grid-template-columns:1fr 1fr}.panel img{height:125px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div class="brand"><div class="logo">🎬</div><div><h1>MANHWA STUDIO</h1><small>YOUR STORY. YOUR CUT.</small></div></div>
+ <span class="pill">STAGE 1 · WEBSITE</span>
+</header>
+<section class="hero">
+ <div class="eyebrow">Creator workspace</div>
+ <h2>Turn panels into<br><span style="color:var(--purple)">cinematic stories.</span></h2>
+ <p>Prepare a long-form manhwa explanation video with ordered panels, narration and camera movement. The video-rendering engine will be connected in the next stage.</p>
+</section>
+<div class="grid">
+ <section class="card">
+  <h3>01 · Project setup</h3><p class="sub">Start by naming your video project.</p>
+  <label for="project">Project name</label><input id="project" type="text" value="My First Manhwa Explanation" maxlength="80">
+  <label for="target">Target video length</label><select id="target"><option>10 minutes</option><option>12 minutes</option><option selected>15 minutes</option><option>18 minutes</option><option>20 minutes</option></select>
+  <label for="style">Camera movement</label><select id="style"><option value="cinematic">Cinematic zoom + pan</option><option value="zoom">Slow zoom-in</option><option value="pan">Horizontal pan</option><option value="static">Static panels</option></select>
+  <label for="script">Explanation script <span style="color:var(--muted);font-weight:400">(optional for now)</span></label>
+  <textarea id="script" placeholder="Paste your original story explanation here. We'll connect script timing in a later stage."></textarea>
+  <div class="notice">Use only manhwa artwork and audio you own, have licensed, or have permission to use. This workspace does not grant rights to copyrighted panels.</div>
+ </section>
+ <section class="card">
+  <h3>02 · Add your media</h3><p class="sub">Select images in the order they should appear.</p>
+  <label>Manhwa panels</label>
+  <div class="upload"><div style="font-size:26px">🖼️</div><strong>Choose panel images</strong><span>JPG, PNG or WebP · select multiple files</span><input id="panels" type="file" accept="image/png,image/jpeg,image/webp" multiple></div>
+  <div id="panelList"></div>
+  <label style="margin-top:18px">Narration audio</label>
+  <div class="upload"><div style="font-size:26px">🎙️</div><strong>Add your voiceover</strong><span>MP3, WAV, M4A or AAC</span><input id="voice" type="file" accept="audio/*"></div>
+  <div id="voiceName" class="status">No narration selected.</div>
+  <div class="row" style="margin-top:14px"><button class="btn secondary" id="save">Save project settings</button><button class="btn" id="render" disabled>Render video · coming next</button></div>
+  <div id="status" class="status" role="status">Your project setup is ready to configure.</div>
+ </section>
+</div>
+<section class="card" style="margin-top:14px">
+ <h3>03 · Production roadmap</h3><p class="sub">We're building the studio in manageable stages.</p>
+ <div class="steps">
+  <div class="step"><b>✓ Website workspace</b><span>Mobile-friendly project setup</span></div>
+  <div class="step"><b>Next · Colab engine</b><span>Connect panel rendering</span></div>
+  <div class="step"><b>Coming · Smart timing</b><span>Match panels to narration</span></div>
+  <div class="step"><b>Coming · AI production</b><span>Script, voice and subtitles</span></div>
+ </div>
+</section>
+<footer>MANHWA STUDIO · EARLY PROTOTYPE · 1080P WORKFLOW PLANNED</footer>
+</div>
+<script>
+const panelInput=document.getElementById('panels'), panelList=document.getElementById('panelList');
+let selected=[];
+function draw(){
+ panelList.innerHTML='';
+ selected.forEach((file,index)=>{
+  const box=document.createElement('div');box.className='panel';
+  const img=document.createElement('img');img.src=URL.createObjectURL(file);img.alt='Panel '+(index+1);
+  const meta=document.createElement('div');meta.className='meta';meta.textContent=(index+1)+'. '+file.name;
+  const controls=document.createElement('div');controls.className='move';
+  const up=document.createElement('button');up.textContent='↑';up.disabled=index===0;up.onclick=()=>{[selected[index-1],selected[index]]=[selected[index],selected[index-1]];draw()};
+  const down=document.createElement('button');down.textContent='↓';down.disabled=index===selected.length-1;down.onclick=()=>{[selected[index+1],selected[index]]=[selected[index],selected[index+1]];draw()};
+  controls.append(up,down);box.append(img,meta,controls);panelList.append(box);
+ });
+}
+panelInput.addEventListener('change',()=>{selected=[...panelInput.files];draw();document.getElementById('status').textContent=selected.length+' panels selected. Use arrows to adjust their order.'});
+document.getElementById('voice').addEventListener('change',e=>{document.getElementById('voiceName').textContent=e.target.files[0]?.name||'No narration selected.'});
+document.getElementById('save').onclick=()=>{
+ const project={name:document.getElementById('project').value,target:document.getElementById('target').value,style:document.getElementById('style').value,script:document.getElementById('script').value,panelNames:selected.map(f=>f.name),voiceName:document.getElementById('voice').files[0]?.name||null};
+ const blob=new Blob([JSON.stringify(project,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='manhwa-studio-project.json';a.click();URL.revokeObjectURL(a.href);
+ document.getElementById('status').textContent='Project settings downloaded as JSON. Keep your media files separately.';
+};
+</script>
+</body></html>
