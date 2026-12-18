@@ -1,6 +1,6 @@
 
-const BACKEND_URL = Netlify.env.get("MANHWA_BACKEND_URL");
-const BACKEND_TOKEN = Netlify.env.get("MANHWA_BACKEND_TOKEN");
+const BACKEND_URL = process.env.MANHWA_BACKEND_URL;
+const BACKEND_TOKEN = process.env.MANHWA_BACKEND_TOKEN;
 
 export default async (request, context) => {
   if (!BACKEND_URL || !BACKEND_TOKEN) {
